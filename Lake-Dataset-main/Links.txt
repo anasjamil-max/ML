@@ -1,0 +1,3 @@
+1. Dataset source: generated in Code/generate_dataset.py (no external link); real examples in folder: Dataset/lake_planner_real_100.jsonl
+2. Presentation / video (Google Drive): https://drive.google.com/file/d/13lhb3jRmfxZXYGsqxf5xlF8YA43JoKeP/view?usp=drive_link
+3. Github Repo: https://github.com/Legharihasham/Lake-Dataset
